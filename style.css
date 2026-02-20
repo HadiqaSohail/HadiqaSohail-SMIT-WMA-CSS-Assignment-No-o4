@@ -1,0 +1,151 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Muli', sans-serif;
+    display:flex;
+}
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:#bd5d38;
+    position:fixed;
+    text-align:center;
+    padding-top:60px;
+}
+
+.sidebar img{
+    width:150px;
+    border-radius:50%;
+    border:8px solid rgba(255,255,255,0.2);
+    margin-bottom:40px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    margin:20px 0;
+}
+
+.sidebar ul li a{
+    text-decoration:none;
+    color:#f8d2c4;
+    font-weight:600;
+    letter-spacing:1px;
+}
+
+.sidebar ul li a:hover{
+    color:white;
+}
+
+
+.main{
+    margin-left:260px;
+    padding:80px 60px;
+    width:100%;
+}
+
+.section{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+
+h1{
+    font-family:'Saira Extra Condensed', sans-serif;
+    font-size:75px;
+    font-weight:700;
+}
+
+.text-primary{
+    color:#bd5d38;
+}
+
+h2{
+    font-family:'Saira Extra Condensed', sans-serif;
+    font-size:50px;
+    margin-bottom:40px;
+}
+
+h3{
+    font-size:24px;
+    font-weight:600;
+}
+
+.subheading{
+    color:#6c757d;
+    margin:10px 0;
+    font-weight:500;
+}
+
+.lead{
+    margin:30px 0;
+    color:#6c757d;
+    line-height:1.8;
+}
+
+
+.social-icons a{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    width:55px;
+    height:55px;
+    background:#495057;
+    color:white;
+    border-radius:50%;
+    margin-right:15px;
+    font-size:22px;
+}
+
+.social-icons a:hover{
+    background:#bd5d38;
+}
+
+.resume-item{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:40px;
+}
+
+.resume-date{
+    color:#bd5d38;
+    font-weight:400;
+}
+skills-icons i{
+    font-size:50px;
+    margin-right:20px;
+    color:#6c757d;
+}
+
+.skills-list{
+    margin-top:50px;
+}
+
+.skills-list li{
+    margin:8px 0;
+}
+}
+.awards-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.awards-list li {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.awards-list i {
+    color: #ffc107;   
+    margin-right: 10px;
+}
